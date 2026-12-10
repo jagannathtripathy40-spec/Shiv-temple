@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shree Shiva Temple</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🕉️ Shree Mahadev Temple</h1>
+    <p class="mantra">|| ॐ नमः शिवाय ||</p>
+  </header>
+
+  <main>
+    <!-- Virtual Darshan & Shivling Section -->
+    <section class="sanctum">
+      <h2>Virtual Darshan & Abhishek</h2>
+      <div class="temple-stage" id="templeStage">
+        <div class="offering-effect" id="offeringEffect"></div>
+        
+        <!-- Pure CSS Shivling -->
+        <div class="shivling-box">
+          <div class="lingam">
+            <div class="tripundra">
+              <span></span>
+              <span></span>
+              <span></span>
+              <div class="tilak"></div>
+            </div>
+          </div>
+          <div class="yoni-base"></div>
+          <div class="pedestal"></div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button onclick="offer('water')">💧 Jal Abhishek</button>
+        <button onclick="offer('flower')">🌸 Offer Flowers</button>
+        <button onclick="offer('aarti')">🪔 Perform Aarti</button>
+      </div>
+      <p id="statusText" class="status-text">Click a button above to perform an offering.</p>
+    </section>
+
+    <!-- Mantra Jap Counter -->
+    <section class="card">
+      <h2>Mantra Jap Counter</h2>
+      <p>Chant <strong>"Om Namah Shivaya"</strong> and track your count:</p>
+      <div class="counter-display" id="japCount">0</div>
+      <div class="controls">
+        <button class="primary-btn" onclick="incrementJap()">Chant (+1)</button>
+        <button class="secondary-btn" onclick="resetJap()">Reset</button>
+      </div>
+    </section>
+
+    <!-- Temple Timings -->
+    <section class="card">
+      <h2>Daily Temple Timings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Ritual</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mangala Aarti</td>
+            <td>05:00 AM</td>
+          </tr>
+          <tr>
+            <td>Morning Darshan & Abhishek</td>
+            <td>06:00 AM – 12:00 PM</td>
+          </tr>
+          <tr>
+            <td>Sandhya Aarti</td>
+            <td>07:00 PM</td>
+          </tr>
+          <tr>
+            <td>Shayan Aarti (Closing)</td>
+            <td>09:30 PM</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Har Har Mahadev 🙏 | Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
